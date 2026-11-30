@@ -4,6 +4,7 @@
     "issuer": "https://account.upanishad.hr/",
     "account": "https://account.upanishad.hr/account"
   },
+  "io.element.e2ee": { "default": false, "force_disable": true },
   "org.matrix.msc4143.rtc_foci": [
     { "type": "livekit", "livekit_service_url": "https://rtc.upanishad.hr/livekit/jwt" }
   ]
